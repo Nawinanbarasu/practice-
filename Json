@@ -1,0 +1,13 @@
+{
+
+"category":[
+   {"name": "chats"}
+ ],
+
+"Products":[
+ {"name":"samosa",
+   "price":1,
+    "category":"chat"}
+]
+}
+
