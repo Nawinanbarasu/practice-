@@ -1,13 +1,208 @@
 {
-
-"category":[
-   {"name": "chats"}
- ],
-
-"Products":[
- {"name":"samosa",
-   "price":1,
-    "category":"chat"}
-]
+  "category": [
+    {
+      "name": "HOT STARTERS"
+    },
+    {
+      "name": "CHICKEN LOADED FRIES"
+    },
+    {
+      "name": "NASHVILLE FULL CHICKEN"
+    },
+    {
+      "name": "SAUCY CHICKEN"
+    },
+    {
+      "name": "NASHVILLE CHICKEN WRAP"
+    },
+    {
+      "name": "MILK SHAKES"
+    },
+    {
+      "name": "MOJITO"
+    },
+    {
+      "name": "NASHVILLE CHICKEN BURGER"
+    },
+    {
+      "name": "ADD-ONS"
+    }
+  ],
+  "products": [
+    {
+      "category": "HOT STARTERS",
+      "name": "Nashville Fried Chicken (5 Pcs)",
+      "price": 59
+    },
+    {
+      "category": "HOT STARTERS",
+      "name": "Nashville Chicken Wings (3 Pcs)",
+      "price": 119
+    },
+    {
+      "category": "HOT STARTERS",
+      "name": "Nashville Chicken Tender (2 Pcs)",
+      "price": 159
+    },
+    {
+      "category": "HOT STARTERS",
+      "name": "Nashville Fried Prawn (15 Pcs)",
+      "price": 199
+    },
+    {
+      "category": "HOT STARTERS",
+      "name": "Nashville Chicken Pops - Small",
+      "price": 129
+    },
+    {
+      "category": "HOT STARTERS",
+      "name": "Nashville Chicken Pops - Large",
+      "price": 199
+    },
+    {
+      "category": "CHICKEN LOADED FRIES",
+      "name": "Nashville Chicken Loaded Fries",
+      "price": 199
+    },
+    {
+      "category": "CHICKEN LOADED FRIES",
+      "name": "Korean Loaded Fries",
+      "price": 219
+    },
+    {
+      "category": "CHICKEN LOADED FRIES",
+      "name": "Cheese Loaded Fries",
+      "price": 229
+    },
+    {
+      "category": "NASHVILLE FULL CHICKEN",
+      "name": "Nashville Full Chicken - Quart",
+      "price": 159
+    },
+    {
+      "category": "NASHVILLE FULL CHICKEN",
+      "name": "Nashville Full Chicken - Half",
+      "price": 309
+    },
+    {
+      "category": "NASHVILLE FULL CHICKEN",
+      "name": "Nashville Full Chicken - Full",
+      "price": 599
+    },
+    {
+      "category": "SAUCY CHICKEN",
+      "name": "Thai Chicken Cup",
+      "price": 99
+    },
+    {
+      "category": "SAUCY CHICKEN",
+      "name": "Korean Honey Wings",
+      "price": 159
+    },
+    {
+      "category": "SAUCY CHICKEN",
+      "name": "Assorted Saucy Tenders",
+      "price": 239
+    },
+    {
+      "category": "NASHVILLE CHICKEN WRAP",
+      "name": "Nashville Chicken Wrap",
+      "price": 129
+    },
+    {
+      "category": "NASHVILLE CHICKEN WRAP",
+      "name": "Cheesy Chicken Wrap",
+      "price": 139
+    },
+    {
+      "category": "NASHVILLE CHICKEN WRAP",
+      "name": "Chicken Jumbo Roll",
+      "price": 159
+    },
+    {
+      "category": "MILK SHAKES",
+      "name": "Cold Milo Shake",
+      "price": 129
+    },
+    {
+      "category": "MILK SHAKES",
+      "name": "Choco Brownie Shake",
+      "price": 129
+    },
+    {
+      "category": "MILK SHAKES",
+      "name": "Strawberry Cheese Cake Shake",
+      "price": 129
+    },
+    {
+      "category": "MOJITO",
+      "name": "Lime Mint Mojito",
+      "price": 79
+    },
+    {
+      "category": "MOJITO",
+      "name": "Blue Mojito",
+      "price": 79
+    },
+    {
+      "category": "MOJITO",
+      "name": "Strawberry Mojito",
+      "price": 99
+    },
+    {
+      "category": "NASHVILLE CHICKEN BURGER",
+      "name": "Korean BBQ Burger",
+      "price": 129
+    },
+    {
+      "category": "NASHVILLE CHICKEN BURGER",
+      "name": "Viral Mini Burger (4 Pieces)",
+      "price": 159
+    },
+    {
+      "category": "NASHVILLE CHICKEN BURGER",
+      "name": "Nashville Chicken Burger",
+      "price": 199
+    },
+    {
+      "category": "NASHVILLE CHICKEN BURGER",
+      "name": "Cheesy Chicken Burger",
+      "price": 229
+    },
+    {
+      "category": "NASHVILLE CHICKEN BURGER",
+      "name": "OG Chicken Smash Burger",
+      "price": 259
+    },
+    {
+      "category": "ADD-ONS",
+      "name": "Hot French Fries",
+      "price": 79
+    },
+    {
+      "category": "ADD-ONS",
+      "name": "Secret Sauce",
+      "price": 20
+    },
+    {
+      "category": "ADD-ONS",
+      "name": "Cheese Dip",
+      "price": 20
+    },
+    {
+      "category": "ADD-ONS",
+      "name": "Ranch Dip",
+      "price": 20
+    },
+    {
+      "category": "ADD-ONS",
+      "name": "Pink Dip",
+      "price": 20
+    },
+    {
+      "category": "ADD-ONS",
+      "name": "Garlic Mayo",
+      "price": 20
+    }
+  ]
 }
-
