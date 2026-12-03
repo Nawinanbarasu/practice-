@@ -1,7 +1,5 @@
 [
-  {
-    "name": "HOT STARTERS"
-  },
+
   {
     "name": "CHICKEN LOADED FRIES"
   },
